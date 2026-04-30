@@ -1,0 +1,5 @@
+streamlit>=1.44.0
+mediapipe>=0.10.14
+Pillow>=10.2.0
+opencv-python>=4.10.0.84
+numpy>=1.26.0
